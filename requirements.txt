@@ -1,0 +1,29 @@
+# Federal Data Scraper Requirements
+# Author: Mir Md Tasnim Alam
+
+# Core
+requests>=2.31.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Data validation
+jsonschema>=4.20.0
+pydantic>=2.5.0
+
+# Scheduling
+schedule>=1.2.0
+apscheduler>=3.10.0
+
+# Configuration
+pyyaml>=6.0.0
+python-dotenv>=1.0.0
+
+# Progress and utilities
+tqdm>=4.66.0
+tenacity>=8.2.0  # Retry logic
+
+# Optional: Database storage
+sqlalchemy>=2.0.0
+
+# Optional: Excel export
+openpyxl>=3.1.0
